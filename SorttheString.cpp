@@ -19,9 +19,9 @@ int32_t main()
         int x, cnt(0);
         string str;
         cin >> x >> str;
-        for (int i = str.size() - 2; i >= 0; i--)
+        for (int i = 1; i < x; i++)
         {
-            if (str[i] == '1')
+            if (str[i] == '0' && str[i - 1] == '1')
                 cnt++;
         }
         cout << cnt << endl;
